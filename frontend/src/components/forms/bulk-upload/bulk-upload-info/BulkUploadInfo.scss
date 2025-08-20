@@ -1,0 +1,62 @@
+@use "../../../../globals" as *;
+
+.bulk-upload-info {
+  border: $border-style;
+  border-radius: 8px;
+  width: 100%;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  .bulk-upload-info-head {
+    display: flex;
+    gap: 8px;
+    h3 {
+      font-size: 16px;
+      font-weight: 600;
+    }
+  }
+  .bulk-upload-info-stats {
+    display: flex;
+    width: 100%;
+    gap: 16px;
+    .bulk-upload-info-stats-item {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      width: 100%;
+      .bulk-upload-info-stats-item-head {
+        font-size: 25px;
+        font-weight: 700;
+      }
+      .bulk-upload-info-stats-item-p {
+        color: #4b5563;
+        font-size: 14px;
+        font-weight: 400;
+      }
+    }
+  }
+  .bulk-upload-info-issues {
+    border-top: $border-style;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    .bulk-upload-info-issues-head {
+      display: flex;
+      gap: 8px;
+      margin-top: 20px;
+      h3 {
+        color: #9a3412;
+        font-size: 16px;
+        font-weight: 600;
+      }
+    }
+    .bulk-upload-info-issues-p {
+      color: #c2410c;
+      font-size: 14px;
+      font-weight: 400;
+    }
+  }
+}

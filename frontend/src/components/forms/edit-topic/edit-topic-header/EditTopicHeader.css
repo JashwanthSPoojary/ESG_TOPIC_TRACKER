@@ -1,0 +1,19 @@
+.edittopicheader {
+  display: flex;
+  flex-direction: column;
+  row-gap: 5px;
+}
+.edittopicheader .editopicheader-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.edittopicheader .editopicheader-head h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+.edittopicheader p {
+  color: #4B5563;
+  font-size: 16px;
+  font-weight: 400;
+}/*# sourceMappingURL=EditTopicHeader.css.map */

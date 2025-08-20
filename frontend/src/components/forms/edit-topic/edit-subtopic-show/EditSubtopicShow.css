@@ -1,0 +1,15 @@
+.edit-subtopic-show {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.edit-subtopic-show .edit-subtopic-show-card {
+  background-color: #F9FAFB;
+  display: flex;
+  gap: 6px;
+  padding: 8px;
+}
+.edit-subtopic-show .edit-subtopic-show-card span {
+  font-size: 16px;
+  font-weight: 500;
+}/*# sourceMappingURL=EditSubtopicShow.css.map */

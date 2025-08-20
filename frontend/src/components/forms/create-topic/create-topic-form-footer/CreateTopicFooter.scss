@@ -1,0 +1,20 @@
+@use "../../../../globals" as *;
+.create-topic-footer {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: $border-style;
+  padding-top: 10px ;
+  .create-topic-footer-headings{
+    p{
+        color: #4B5563;
+        font-size: 16px;
+        font-weight: 400;
+    }
+  }
+  .create-topic-footer-buttons {
+    display: flex;
+    gap: 15px;
+  }
+}

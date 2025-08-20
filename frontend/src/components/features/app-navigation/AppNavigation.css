@@ -1,0 +1,35 @@
+.app-navigation {
+  background-color: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  padding: 16px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.app-navigation .app-navigation-search {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  width: 100%;
+  position: relative;
+}
+.app-navigation .app-navigation-search input {
+  border: none;
+  background-color: transparent;
+  font-size: 14px;
+  font-weight: 400;
+  width: 100%;
+  padding-left: 40px;
+  padding-right: 12px;
+  padding-block: 8px;
+  font-size: 14px;
+  font-weight: 400;
+}
+.app-navigation .app-navigation-search span {
+  position: absolute;
+  top: 60%;
+  left: 1.5%;
+  transform: translate(-50%, -50%);
+}/*# sourceMappingURL=AppNavigation.css.map */

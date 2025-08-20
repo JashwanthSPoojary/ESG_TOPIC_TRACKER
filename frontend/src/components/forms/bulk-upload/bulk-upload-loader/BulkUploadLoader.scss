@@ -1,0 +1,28 @@
+@use "../../../../globals" as *;
+
+.bulk-upload-loader {
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+  gap: 8px;
+  border: $border-style;
+  .loader {
+    border-radius: 50%; 
+    height: 20px; 
+    width: 20px; 
+    border-bottom: 2px solid #2563eb; 
+    border-left: 2px solid transparent;
+    animation: spin 1s linear infinite; 
+  }
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  span{
+    color: #4B5563;
+    font-size: 14px;
+    font-weight: 400;
+  }
+}

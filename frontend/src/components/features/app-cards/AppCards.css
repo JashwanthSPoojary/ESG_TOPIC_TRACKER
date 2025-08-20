@@ -1,0 +1,133 @@
+.app-card {
+  background: #ffffff;
+  width: 100%;
+  padding-block: 24px;
+  padding-inline: 24px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+.app-card .app-card-layer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 90px;
+  padding-bottom: 12px;
+}
+.app-card .app-card-layer .app-card-header {
+  display: flex;
+  flex-direction: row;
+  row-gap: 4px;
+}
+.app-card .app-card-layer .app-card-header .app-card-dropdown {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-right: 12px;
+}
+.app-card .app-card-layer .app-card-header .app-card-dropdown button {
+  border: none;
+  background: transparent;
+  padding: 4px;
+  cursor: pointer;
+}
+.app-card .app-card-layer .app-card-header .app-card-header-head {
+  display: flex;
+  flex-direction: column;
+  row-gap: 8px;
+}
+.app-card .app-card-layer .app-card-header .app-card-header-head .app-card-header-head-p1 {
+  display: flex;
+  gap: 12px;
+}
+.app-card .app-card-layer .app-card-header .app-card-header-head .app-card-header-head-p1 h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+.app-card .app-card-layer .app-card-header .app-card-header-head .app-card-header-head-p2 p {
+  color: #4b5563;
+  font-size: 14px;
+  font-weight: 400;
+}
+.app-card .app-card-layer .app-card-edit {
+  display: flex;
+  gap: 8px;
+}
+.app-card .app-card-dropdown {
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+}
+.app-card .app-card-dropdown .app-card-dropdown-framework {
+  display: flex;
+  flex-direction: column;
+  row-gap: 12px;
+  padding-top: 17px;
+  border-top: 1px solid #e5e7eb;
+}
+.app-card .app-card-dropdown .app-card-dropdown-framework h4 {
+  font-size: 16px;
+  font-weight: 600;
+}
+.app-card .app-card-dropdown .app-card-dropdown-framework .app-card-dropdown-framework-mini-cards {
+  display: flex;
+  gap: 4px;
+}
+.app-card .app-card-dropdown .app-card-dropdown-subtopic {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 17px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+}
+.app-card .app-card-dropdown .app-card-dropdown-subtopic .app-card-dropdown-subtopic-head {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  padding-block: 6px;
+}
+.app-card .app-card-dropdown .app-card-dropdown-subtopic .app-card-dropdown-subtopic-head h4 {
+  font-size: 16px;
+  font-weight: 600;
+}
+.app-card .app-card-dropdown .app-card-dropdown-subtopic .app-card-dropdown-subtopic-cards {
+  display: flex;
+  flex-direction: column;
+  row-gap: 12px;
+}
+.app-card .app-card-dropdown .app-card-dropdown-subtopic .app-card-dropdown-subtopic-cards .app-card-dropdown-subtopic-card {
+  padding: 17px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  display: flex;
+  row-gap: 8px;
+  background: #f9fafb;
+  justify-content: space-between;
+  align-items: center;
+}
+.app-card .app-card-dropdown .app-card-dropdown-subtopic .app-card-dropdown-subtopic-cards .app-card-dropdown-subtopic-card .app-card-dropdown-subtopic-card-p1 {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.app-card .app-card-dropdown .app-card-dropdown-subtopic .app-card-dropdown-subtopic-cards .app-card-dropdown-subtopic-card .app-card-dropdown-subtopic-card-p1 .app-card-dropdown-subtopic-card-p1-head {
+  display: flex;
+  gap: 12px;
+}
+.app-card .app-card-dropdown .app-card-dropdown-subtopic .app-card-dropdown-subtopic-cards .app-card-dropdown-subtopic-card .app-card-dropdown-subtopic-card-p1 .app-card-dropdown-subtopic-card-p1-head h5 {
+  font-size: 16px;
+  font-weight: 500;
+}
+.app-card .app-card-dropdown .app-card-dropdown-subtopic .app-card-dropdown-subtopic-cards .app-card-dropdown-subtopic-card .app-card-dropdown-subtopic-card-p1 .app-card-dropdown-subtopic-card-p1-desc {
+  display: flex;
+  gap: 4px;
+}
+.app-card .app-card-dropdown .app-card-dropdown-subtopic .app-card-dropdown-subtopic-cards .app-card-dropdown-subtopic-card .app-card-dropdown-subtopic-card-p1 .app-card-dropdown-subtopic-card-p1-desc .app-card-dropdown-subtopic-card-p1-desc-r1 {
+  color: #4b5563;
+}
+.app-card .app-card-dropdown .app-card-dropdown-subtopic .app-card-dropdown-subtopic-cards .app-card-dropdown-subtopic-card .app-card-dropdown-subtopic-card-p2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}/*# sourceMappingURL=AppCards.css.map */

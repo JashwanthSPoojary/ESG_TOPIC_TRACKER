@@ -1,0 +1,19 @@
+@use "../../../globals" as *;
+.mini-card {
+  padding-block: 4px;
+  padding-inline: 8px;
+  border: $border-style;
+  display: flex;
+  gap: 4px;
+  .mini-card-p1 {
+    .mini-card-p1-r1 {
+      font-size: 12px;
+      font-weight: 500;
+    }
+    .mini-card-p1-r2 {
+      color: #4b5563;
+      font-size: 12px;
+      font-weight: 400;
+    }
+  }
+}

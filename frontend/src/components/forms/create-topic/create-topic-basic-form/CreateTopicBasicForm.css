@@ -1,0 +1,36 @@
+.create-topic-basic-form-inputs-topics {
+  display: flex;
+  width: 100%;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.create-topic-basic-form-inputs-descriptions {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 16px;
+}
+.create-topic-basic-form-inputs-descriptions div {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+.create-topic-basic-form-inputs-descriptions div label {
+  font-weight: 500;
+  font-size: 16px;
+}
+.create-topic-basic-form-inputs-descriptions div textarea {
+  padding-inline: 12px;
+  padding-block: 8px;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  min-height: 80px;
+  font-size: 14px;
+  font-weight: 100;
+  resize: vertical;
+}
+.create-topic-basic-form-inputs-descriptions div textarea:focus {
+  box-shadow: 0 0 0 5px rgba(0, 0, 0, 0.1);
+}/*# sourceMappingURL=CreateTopicBasicForm.css.map */

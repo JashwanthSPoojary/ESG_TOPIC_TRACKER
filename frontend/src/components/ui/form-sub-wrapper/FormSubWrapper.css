@@ -1,0 +1,35 @@
+.framework-references-form {
+  border: 1px solid #e5e7eb;
+  padding: 17px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+.framework-references-form .framework-references-heading {
+  display: flex;
+  justify-content: space-between;
+}
+.framework-references-form .framework-references-heading h4 {
+  font-size: 18px;
+  font-weight: 500;
+}
+.framework-references-form .framework-references-heading span {
+  cursor: pointer;
+  font-size: 1rem;
+}
+.framework-references-form .framework-references-heading-v2 h4 {
+  font-size: 18px;
+  font-weight: 500;
+}
+.framework-references-form .framework-references-inputs {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+@media (max-width: 1150px) {
+  .framework-references-form .framework-references-inputs {
+    flex-wrap: wrap;
+  }
+}/*# sourceMappingURL=FormSubWrapper.css.map */

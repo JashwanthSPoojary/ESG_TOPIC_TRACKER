@@ -1,0 +1,47 @@
+.app-navbar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.app-navbar .app-navbar-p1 {
+  display: flex;
+  justify-content: space-between;
+}
+.app-navbar .app-navbar-p1 .app-navbar-left p {
+  color: #4b5563;
+}
+.app-navbar .app-navbar-p1 .app-navbar-right {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.app-navbar .app-navbar-p1 .app-navbar-right-v2 {
+  display: none;
+}
+@media (max-width: 1350px) {
+  .app-navbar .app-navbar-p1 .app-navbar-right {
+    display: none;
+  }
+  .app-navbar .app-navbar-p1 .app-navbar-right-v2 {
+    display: flex;
+    align-items: center;
+  }
+}
+.app-navbar .app-navbar-p2 {
+  display: none;
+}
+@media (max-width: 1350px) {
+  .app-navbar .app-navbar-right {
+    display: none;
+  }
+  .app-navbar .app-navbar-right-v2 {
+    display: flex;
+    align-items: center;
+  }
+  .app-navbar .app-navbar-p2 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+  }
+}/*# sourceMappingURL=AppNavbar.css.map */

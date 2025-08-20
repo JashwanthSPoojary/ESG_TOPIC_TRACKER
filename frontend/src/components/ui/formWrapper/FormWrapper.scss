@@ -1,0 +1,46 @@
+@use "../../../globals" as *;
+
+.create-topic-basic-form {
+  border: $border-style;
+  border-radius: 8px;
+  .create-topic-basic-form-heading {
+    padding-inline: 24px;
+    padding-block: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    h3 {
+      font-weight: 600;
+      font-size: 18px;
+    }
+    button {
+      cursor: pointer;
+      background-color: white;
+      border: $border-style;
+      padding: 12px;
+      border-radius: 6px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      span {
+        font-size: 14px;
+        font-weight: 500;
+      }
+    }
+  }
+  .create-topic-basic-form-heading-v2 {
+    padding: 24px;
+    h3 {
+      font-weight: 600;
+      font-size: 18px;
+    }
+  }
+  .create-topic-basic-form-inputs {
+    padding-inline: 24px;
+    padding-block: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+}

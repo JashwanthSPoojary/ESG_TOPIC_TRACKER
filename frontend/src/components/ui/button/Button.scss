@@ -1,0 +1,36 @@
+@use "../../../globals" as *;
+.button {
+  cursor: pointer;
+  background-color: white;
+  border: $border-style;
+  padding: 12px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  span {
+    font-size: 16px;
+    font-weight: 500;
+  }
+}
+.button-v2 {
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  background-color: white;
+  border: $border-style;
+  padding: 12px;
+  border-radius: 6px;
+  span {
+    font-size: 16px;
+    font-weight: 500;
+  }
+}
+.black {
+  background-color: black;
+  color: white;
+}
+.disable{
+    opacity: 0.5;
+}

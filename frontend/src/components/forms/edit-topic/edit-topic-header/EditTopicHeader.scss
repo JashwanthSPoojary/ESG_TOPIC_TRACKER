@@ -1,0 +1,19 @@
+.edittopicheader {
+    display: flex;
+    flex-direction: column;
+    row-gap: 5px;
+  .editopicheader-head{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    h2{
+      font-size: 20px;
+      font-weight: 600;
+    }
+  }
+  p{
+    color: #4B5563;
+    font-size: 16px;
+    font-weight: 400;
+  }
+}

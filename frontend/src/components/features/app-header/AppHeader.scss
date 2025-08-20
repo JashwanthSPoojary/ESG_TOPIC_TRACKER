@@ -1,0 +1,39 @@
+@use "../../../globals" as *;
+
+.app-header {
+  padding: 16px;
+  color: #2563eb;
+  background-color: rgb(239 246 255);
+  opacity: 1;
+  border-radius: 8px;
+  border: $border-style;
+  .app-header-layer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .app-header-layer-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      .app-header-layer-left-text {
+        h3 {
+          color: #1e3a8a;
+          font-size: 16px;
+          font-weight: 600;
+        }
+        p {
+          font-size: 14px;
+          font-weight: 400;
+        }
+      }
+    }
+    .app-header-layer-right {
+      display: flex;
+      gap: 8px;
+      span {
+        font-size: 14px;
+        font-weight: 400;
+      }
+    }
+  }
+}

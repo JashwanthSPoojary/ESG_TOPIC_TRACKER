@@ -1,0 +1,46 @@
+.app-stats-item {
+  background-color: #FFFFFF;
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  width: 100%;
+}
+.app-stats-item .app-stats-item-layer {
+  display: flex;
+  justify-content: space-between;
+  justify-content: center;
+  align-items: center;
+  justify-content: space-between;
+}
+.app-stats-item .app-stats-item-layer .app-stats-item-left {
+  display: flex;
+  flex-direction: column;
+}
+.app-stats-item .app-stats-item-layer .app-stats-item-left .app-stats-item-left-p1 {
+  color: #4b5563;
+  font-size: 14px;
+  font-weight: 400;
+}
+.app-stats-item .app-stats-item-layer .app-stats-item-left .app-stats-item-left-p2 {
+  font-size: 24px;
+  font-weight: 700;
+}
+.app-stats-item .app-stats-item-layer .app-stats-item-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  padding: 8px;
+}
+.app-stats-item .app-stats-item-layer .green {
+  background-color: #dcfce7;
+}
+.app-stats-item .app-stats-item-layer .blue {
+  background-color: #DBEAFE;
+}
+.app-stats-item .app-stats-item-layer .purple {
+  background-color: #F3E8FF;
+}
+.app-stats-item .app-stats-item-layer .orange {
+  background-color: #FFEDD5;
+}/*# sourceMappingURL=AppStats.css.map */

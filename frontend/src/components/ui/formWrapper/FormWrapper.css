@@ -1,0 +1,44 @@
+.create-topic-basic-form {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+.create-topic-basic-form .create-topic-basic-form-heading {
+  padding-inline: 24px;
+  padding-block: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.create-topic-basic-form .create-topic-basic-form-heading h3 {
+  font-weight: 600;
+  font-size: 18px;
+}
+.create-topic-basic-form .create-topic-basic-form-heading button {
+  cursor: pointer;
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  padding: 12px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+.create-topic-basic-form .create-topic-basic-form-heading button span {
+  font-size: 14px;
+  font-weight: 500;
+}
+.create-topic-basic-form .create-topic-basic-form-heading-v2 {
+  padding: 24px;
+}
+.create-topic-basic-form .create-topic-basic-form-heading-v2 h3 {
+  font-weight: 600;
+  font-size: 18px;
+}
+.create-topic-basic-form .create-topic-basic-form-inputs {
+  padding-inline: 24px;
+  padding-block: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}/*# sourceMappingURL=FormWrapper.css.map */

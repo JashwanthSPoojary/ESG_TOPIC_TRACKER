@@ -1,0 +1,17 @@
+.app {
+  background-color: #f9fafb;
+  width: 100%;
+  min-height: 100vh;
+}
+.app .app-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-inline: 60px;
+  padding: 25px;
+}
+.app .app-container .app-cards {
+  display: flex;
+  flex-direction: column;
+  row-gap: 18px;
+}/*# sourceMappingURL=App.css.map */
